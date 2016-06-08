@@ -28,3 +28,7 @@ git pull
 git checkout ubc
 git merge master
 ```
+
+## Notes to UBC Contributors
+* When creating PR, based of master branch, not UBC branch.
+* When adding new problems, add them to Contrib/UBC directory instead of OpenProblemLibrary/UBC as those problems are managed by upstream (https://github.com/ubc/webwork-open-problem-library/blob/master/Contrib/README). If you want those problems to be used in the UBC repo right away, please mention it in PR and ping @xcompass. I'll add those problems to ubc branch, which is used in production at UBC.
